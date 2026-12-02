@@ -1,0 +1,18 @@
+{
+  "name": "personal-notes-app",
+  "version": "1.0.0",
+  "description": "Full Stack MERN Personal Notes App with User Isolation, CRUD, Tagging, and Search",
+  "scripts": {
+    "install:server": "npm --prefix server install",
+    "install:client": "npm --prefix client install",
+    "install-all": "npm run install:server && npm run install:client",
+    "server": "npm --prefix server start",
+    "server:dev": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "client:build": "npm --prefix client run build",
+    "dev": "node -e \"const { spawn } = require('child_process'); spawn('npm', ['run', 'server'], { stdio: 'inherit', shell: true }); spawn('npm', ['run', 'client'], { stdio: 'inherit', shell: true });\""
+  },
+  "keywords": ["mern", "notes-app", "mongodb", "express", "react", "node"],
+  "author": "",
+  "license": "ISC"
+}
